@@ -5,3 +5,102 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/fletcheroco2012-jpg/vintage-app.git
 git push -u origin main
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..4d6488178d61d53c129fa152c4ee3d308f11cec7
+--- /dev/null
++++ b/index.html
+@@ -0,0 +1,93 @@
++<!DOCTYPE html>
++<html lang="en">
++  <head>
++    <meta charset="utf-8" />
++    <meta name="viewport" content="width=device-width, initial-scale=1" />
++    <title>Vintage Finds</title>
++    <link rel="preconnect" href="https://fonts.googleapis.com" />
++    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
++    <link
++      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap"
++      rel="stylesheet"
++    />
++    <link rel="stylesheet" href="styles.css" />
++  </head>
++  <body>
++    <header class="hero">
++      <div class="hero__overlay"></div>
++      <div class="hero__content">
++        <p class="hero__kicker">Curated Guide</p>
++        <h1 class="hero__title">Discover Exceptional Vintage Shops</h1>
++        <p class="hero__subtitle">
++          Explore a hand-picked directory of vintage boutiques, thrift gems, and
++          timeless design studios across the globe.
++        </p>
++        <a class="hero__cta" href="#explore">Start Exploring</a>
++      </div>
++    </header>
++
++    <main class="page" id="explore">
++      <section class="filters" aria-label="Filters">
++        <div class="filters__group">
++          <label class="filters__label" for="search">Search</label>
++          <input
++            type="search"
++            id="search"
++            placeholder="Search by name or highlight"
++            aria-label="Search stores"
++          />
++        </div>
++        <div class="filters__group">
++          <label class="filters__label" for="location">Location</label>
++          <select id="location" aria-label="Filter by location">
++            <option value="all">All Cities</option>
++          </select>
++        </div>
++        <div class="filters__group">
++          <label class="filters__label" for="style">Style</label>
++          <select id="style" aria-label="Filter by style">
++            <option value="all">All Styles</option>
++          </select>
++        </div>
++        <div class="filters__group">
++          <label class="filters__label" for="sort">Sort</label>
++          <select id="sort" aria-label="Sort stores">
++            <option value="featured">Featured</option>
++            <option value="az">Name A → Z</option>
++            <option value="za">Name Z → A</option>
++            <option value="newest">Newest Addition</option>
++          </select>
++        </div>
++      </section>
++
++      <section class="grid" aria-live="polite" aria-busy="false"></section>
++
++      <template id="store-card">
++        <article class="card">
++          <div class="card__image-wrapper">
++            <img class="card__image" alt="" loading="lazy" />
++            <span class="card__tag"></span>
++          </div>
++          <div class="card__content">
++            <div class="card__heading">
++              <h2 class="card__title"></h2>
++              <p class="card__meta"></p>
++            </div>
++            <p class="card__description"></p>
++            <ul class="card__highlights"></ul>
++            <a class="card__link" target="_blank" rel="noopener"></a>
++          </div>
++        </article>
++      </template>
++    </main>
++
++    <footer class="page__footer">
++      <p>Vintage Finds is an editorial guide to independent vintage retailers.</p>
++      <p>
++        Want to recommend a shop? <a href="mailto:hello@vintagefinds.app">Get in touch</a>.
++      </p>
++    </footer>
++
++    <script src="app.js" defer></script>
++  </body>
++</html>
